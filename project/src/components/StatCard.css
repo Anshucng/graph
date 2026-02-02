@@ -1,0 +1,44 @@
+.stat-card {
+  background-color: #121212;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.stat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  color: #aaa;
+}
+
+.percent {
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.percent.green {
+  color: #4ade80;
+}
+
+.percent.red {
+  color: #f87171;
+}
+
+.value {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.value.green {
+  color: #22c55e;
+}
+
+.value.red {
+  color: #ef4444;
+}
+
+.value.blue {
+  color: #3b82f6;
+}
